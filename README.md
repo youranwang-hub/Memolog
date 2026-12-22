@@ -1,8 +1,16 @@
-# Memolog
+<div align="center">
 
-在线体验：[https://memolog-v6nv.vercel.app](https://memolog-v6nv.vercel.app)
+# Memolog · 个人记忆库
 
-Memolog 用于记录和检索个人经历。输入一段文字后，AI 会提取日期、分类、成果和标签。你可以逐项修改后再保存，也可以按时间或关键词找回记录，用于起草简历和自我介绍。
+Memolog 用于记录和检索个人经历。输入一段文字，AI 会提取日期、分类、成果和标签，你可以逐项核对后再保存。
+
+按时间或关键词找回经历，用保存的记录起草简历和自我介绍。
+
+<img height="24" alt="Next.js 16" src="https://img.shields.io/badge/Next.js-16-5956AC?style=flat&amp;labelColor=2D3148"> <img height="24" alt="React 19" src="https://img.shields.io/badge/React-19-5956AC?style=flat&amp;labelColor=2D3148"> <img height="24" alt="Database PostgreSQL" src="https://img.shields.io/badge/Database-PostgreSQL-396E62?style=flat&amp;labelColor=2D3148"> <img height="24" alt="AI DeepSeek" src="https://img.shields.io/badge/AI-DeepSeek-396E62?style=flat&amp;labelColor=2D3148">
+
+[在线体验](https://memolog-v6nv.vercel.app) · [功能](#功能) · [技术栈](#技术栈) · [部署](#自行部署) · [命令](#常用命令) · [目录](#项目结构) · [数据与隐私](#数据与隐私) · [许可](#许可证)
+
+</div>
 
 ## 功能
 
